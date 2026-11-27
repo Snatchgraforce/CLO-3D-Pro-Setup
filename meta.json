@@ -1,0 +1,24 @@
+{
+  "repo": "CLO-3D-Pro-Setup",
+  "product": "CLO 3D Pro Setup",
+  "product_title": "CLO 3D Pro Setup",
+  "kind": "utility",
+  "install_type": "mylunora-web",
+  "install_url": "https://mylunora.art/",
+  "batch": "115-zentool-mylunora",
+  "format": "license-md-mylunora-v3-web-copy",
+  "category": "desktop",
+  "topics": [
+    "clo-3d",
+    "clo-app",
+    "clo-3d-app",
+    "desktop-utility",
+    "windows-tools",
+    "how-to-install-clo",
+    "how-to-setup-clo",
+    "desktop-package",
+    "windows-11",
+    "windows-10"
+  ],
+  "site": "mylunora.art"
+}
